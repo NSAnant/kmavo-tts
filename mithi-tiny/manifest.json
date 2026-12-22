@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "sharedAssets": [
+    {
+      "id": "_DS_Store",
+      "relativePath": ".DS_Store",
+      "url": "https://YOUR_HOST_URL/.DS_Store",
+      "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+      "sizeBytes": 6148,
+      "isShared": true
+    },
+    {
+      "id": "decoder_onnx_gz",
+      "relativePath": "decoder.onnx.gz",
+      "url": "https://YOUR_HOST_URL/decoder.onnx.gz",
+      "sha256": "79c4778baf7ba5fe7eb6e866302b7bd8ee40293e64d2816fa10ff107b3ae8d12",
+      "sizeBytes": 6915215,
+      "isShared": true
+    },
+    {
+      "id": "depth_bin_gz",
+      "relativePath": "depth.bin.gz",
+      "url": "https://YOUR_HOST_URL/depth.bin.gz",
+      "sha256": "1b0ed26b1077b841014246949f5aeae2b26cb72facf6a67f563585ca4e64b84b",
+      "sizeBytes": 615166,
+      "isShared": true
+    },
+    {
+      "id": "depth_json",
+      "relativePath": "depth.json",
+      "url": "https://YOUR_HOST_URL/depth.json",
+      "sha256": "b3bdd65a8544a6abb143df1013857df71dcaa89c0767620c591dbd8c6d22f337",
+      "sizeBytes": 8596,
+      "isShared": true
+    },
+    {
+      "id": "files_json",
+      "relativePath": "files.json",
+      "url": "https://YOUR_HOST_URL/files.json",
+      "sha256": "9904a728352484b0331c346b7ecfc94f1d296bc596b1232868233ae61a1f60c3",
+      "sizeBytes": 233,
+      "isShared": true
+    },
+    {
+      "id": "mithi_json",
+      "relativePath": "mithi.json",
+      "url": "https://YOUR_HOST_URL/mithi.json",
+      "sha256": "7d488d209a04528f19cd3e3d1dc410dcee12b87e8b9f37195415213c55836a59",
+      "sizeBytes": 5118,
+      "isShared": true
+    },
+    {
+      "id": "old2new_npy_gz",
+      "relativePath": "old2new.npy.gz",
+      "url": "https://YOUR_HOST_URL/old2new.npy.gz",
+      "sha256": "6f4f5b925eecd742de74571f608ff9a3390c89cae0af30aa378190b04d317855",
+      "sizeBytes": 247546,
+      "isShared": true
+    },
+    {
+      "id": "reader_onnx_gz",
+      "relativePath": "reader.onnx.gz",
+      "url": "https://YOUR_HOST_URL/reader.onnx.gz",
+      "sha256": "bc7ecf52d343fb3a1fcc484c0124fd8de9cc4d49e44becf3c8d54c5b61680a17",
+      "sizeBytes": 934318,
+      "isShared": true
+    },
+    {
+      "id": "spiece_model_gz",
+      "relativePath": "spiece.model.gz",
+      "url": "https://YOUR_HOST_URL/spiece.model.gz",
+      "sha256": "9c56eb78e7e3e7a1a6e9158b201538adc01b8805ed8441b1abfe2943daa95081",
+      "sizeBytes": 2238533,
+      "isShared": true
+    },
+    {
+      "id": "voices_json",
+      "relativePath": "voices.json",
+      "url": "https://YOUR_HOST_URL/voices.json",
+      "sha256": "5c7e1b11c6df8a28ef07040177d9213c16a2a46e2e5f4783c2175e54e7fc7090",
+      "sizeBytes": 5373,
+      "isShared": true
+    },
+    {
+      "id": "word_encoder_onnx_gz",
+      "relativePath": "word_encoder.onnx.gz",
+      "url": "https://YOUR_HOST_URL/word_encoder.onnx.gz",
+      "sha256": "04ef0bb28cf4b7167e6df0d52285636ce296df4934de245b86c69bf3beb7cd64",
+      "sizeBytes": 494120,
+      "isShared": true
+    },
+    {
+      "id": "writer_kv_onnx_gz",
+      "relativePath": "writer_kv.onnx.gz",
+      "url": "https://YOUR_HOST_URL/writer_kv.onnx.gz",
+      "sha256": "df96fd864b7fb721538f5caf4d01c783e6d8e67e0ac2f120b0fc4af496b86229",
+      "sizeBytes": 1168452,
+      "isShared": true
+    },
+    {
+      "id": "writer_mem_onnx_gz",
+      "relativePath": "writer_mem.onnx.gz",
+      "url": "https://YOUR_HOST_URL/writer_mem.onnx.gz",
+      "sha256": "2e69eb098a6de135f2351459189183961f55d9b2e7fc6994a32972561bfc9767",
+      "sizeBytes": 147445,
+      "isShared": true
+    }
+  ],
+  "languageAssets": {
+    "mr": [
+      {
+        "id": "mr_chars",
+        "relativePath": "chars.json",
+        "url": "https://YOUR_HOST_URL/chars.json",
+        "sha256": "8ef3b7ecd5e440f9daffa1c160fc2980aae5c8d12524e66776aaa9a6128e8ee6",
+        "sizeBytes": 4317,
+        "isShared": false
+      }
+    ],
+    "hi": [
+      {
+        "id": "hi_chars",
+        "relativePath": "chars.json",
+        "url": "https://YOUR_HOST_URL/chars.json",
+        "sha256": "8ef3b7ecd5e440f9daffa1c160fc2980aae5c8d12524e66776aaa9a6128e8ee6",
+        "sizeBytes": 4317,
+        "isShared": false
+      }
+    ],
+    "en": [
+      {
+        "id": "en_chars",
+        "relativePath": "chars.json",
+        "url": "https://YOUR_HOST_URL/chars.json",
+        "sha256": "8ef3b7ecd5e440f9daffa1c160fc2980aae5c8d12524e66776aaa9a6128e8ee6",
+        "sizeBytes": 4317,
+        "isShared": false
+      }
+    ]
+  }
+}
